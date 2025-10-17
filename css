@@ -1,0 +1,17 @@
+HotelManagementSystem/
+│
+├── src/
+│   └── hotel/
+│       ├── Main.java
+│       ├── Room.java
+│       ├── Customer.java
+│       ├── DataStore.java
+│       ├── LoginFrame.java
+│       ├── MainFrame.java
+│       ├── AddRoomPanel.java
+│       ├── ManageRoomsPanel.java
+│       ├── CheckInPanel.java
+│       └── CheckOutPanel.java
+│
+├── README.md
+└── LICENSE  (optional)
